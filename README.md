@@ -1,3 +1,5 @@
+
+
 <h1 align="center" style="color:#fff;background-color:#3e4247;font-family:Monaco">YARD-FRONTEND</h1>
 <br />
 <div align="center"><strong>This Real Estate web app is for a 🔥 <a style="color:#fff;background-color:#f9b0c6;" href="http://kurskurskurs.erodionov.ru"><em>COURSE ON THE FRONTEND</em></a> by <a href="https://github.com/evgenyrodionov">Evgeny Rodionov</a></strong></div>
@@ -69,7 +71,7 @@ deploys the app on the [now.sh](https://zeit.co/now).
 
 `yarn lint` runs eslint linter.
 
-`yarn lint:css` runs slylelint linter.
+`yarn lint:css` runs stylelint linter.
 
 `yarn flow` runs flow types checking.
 
